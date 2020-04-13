@@ -4,7 +4,7 @@
 
 Advanced torches are a new set of Lighting sources added by Hyper Lighting. They look and act the same as the original Minecraft Torches, with one small difference. They can be extinguished and re-ignited. The torches also come in 6 colors, being Orange, Red, Blue, Green, and Purple (they do not emit colored light, unfortunately. The colors are more for looks).
 
-Torches can be ignited and extinguished with the Torch Lighter tool (also added by this mod).
+Torches can be ignited and extinguished with the [Torch Lighter Tool](https://github.com/hypherionmc/hyperlighting_public/wiki/Torch-Lighter) (also added by this mod).
 
 ***
 
