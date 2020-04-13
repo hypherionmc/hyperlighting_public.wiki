@@ -6,7 +6,7 @@ The light sources added by this mod includes:
 
 * [Torches](https://github.com/hypherionmc/hyperlighting_public/wiki/Advanced-Torches) that can be turned on and off (based on the Default Minecraft Torches)
 * [Lanterns](https://github.com/hypherionmc/hyperlighting_public/wiki/Advanced-Lanterns) that can be turned on and off
-* Tiki Torches (cause why not)
+* [Tiki Torches](https://github.com/hypherionmc/hyperlighting_public/wiki/Tiki-Torches) (cause why not)
 * Underwater Lanterns (Yes they work underwater. Why? Spongebob makes campfires underwater and you wanna ask me why??)
 * Underwater Torches  
 
