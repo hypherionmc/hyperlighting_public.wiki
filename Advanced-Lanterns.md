@@ -3,7 +3,7 @@
 ***
 Advanced Lanterns are another type of light source added to Minecraft by Hyper Lighting. Like the [Advanced Torches](https://github.com/hypherionmc/hyperlighting_public/wiki/Advanced-Torches), they can also be extinguished and relighted, and also come in 5 different colors.  
   
-They are also lighted and extinguished using the Torch Lighter Tool.
+They are also lighted and extinguished using the [Torch Lighter Tool](https://github.com/hypherionmc/hyperlighting_public/wiki/Torch-Lighter).
 
 ***
 ## Crafting
