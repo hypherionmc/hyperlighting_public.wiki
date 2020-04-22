@@ -9,6 +9,7 @@ The light sources added by this mod includes:
 * [Tiki Torches](https://github.com/hypherionmc/hyperlighting_public/wiki/Tiki-Torches) (cause why not)
 * [Underwater Lanterns](https://github.com/hypherionmc/hyperlighting_public/wiki/Underwater-Lanterns-and-Torches-(Soul-Fire)) (Yes they work underwater. Why? Spongebob makes campfires underwater and you wanna ask me why??)
 * [Underwater Torches](https://github.com/hypherionmc/hyperlighting_public/wiki/Underwater-Lanterns-and-Torches-(Soul-Fire))
+* Candles
 * Disco Light (Because reasons)  
 
 All the light sources added by this mod (Excluding the Underwater Torch, Lantern, Candle in a Jar, and Disco Light), come in 13 different colors. They can emit colored light by using Colored Lux. See more info here
