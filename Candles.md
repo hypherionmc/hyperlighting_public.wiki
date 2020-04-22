@@ -1,4 +1,4 @@
-![Advanced Header](https://raw.githubusercontent.com/hypherionmc/hyperlighting_public/master/wiki_images/torches_header.png)
+![Advanced Header](https://raw.githubusercontent.com/hypherionmc/hyperlighting_public/master/wiki_images/candle_header.png)
 
 ***
 
